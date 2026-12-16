@@ -1,23 +1,16 @@
-<svg width="1000" height="145" viewBox="0 0 1000 145" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <rect width="1000" height="145" rx="16" fill="#0D1117" />
-  <rect x="2" y="2" width="996" height="141" rx="14" stroke="#00F5FF" stroke-width="2" stroke-opacity="0.8" />
+<svg width="1000" height="105" viewBox="0 0 1000 105" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1000" height="105" rx="14" fill="#0D1117" />
+  <rect x="2" y="2" width="996" height="101" rx="12" stroke="#00F5FF" stroke-width="2" stroke-opacity="0.8" />
 
-  
-  <circle cx="26" cy="22" r="4.5" fill="#00F5FF" opacity="0.9" />
-  <circle cx="43" cy="22" r="4.5" fill="#00F5FF" opacity="0.55" />
-  <circle cx="60" cy="22" r="4.5" fill="#00F5FF" opacity="0.25" />
+  <circle cx="24" cy="20" r="4" fill="#00F5FF" opacity="0.9" />
+  <circle cx="39" cy="20" r="4" fill="#00F5FF" opacity="0.55" />
+  <circle cx="54" cy="20" r="4" fill="#00F5FF" opacity="0.25" />
 
-  
-  <text x="130" y="55" fill="#00F5FF" font-size="16" opacity="0.7">✦</text>
-  <text x="855" y="108" fill="#00F5FF" font-size="16" opacity="0.7">✧</text>
-
-  
-  <text x="500" y="70" text-anchor="middle" fill="#00F5FF" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="38" font-weight="bold" letter-spacing="2">
+  <text x="500" y="54" text-anchor="middle" fill="#00F5FF" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="32" font-weight="bold" letter-spacing="2">
     ✧ Mr_PanoZzz 🐺🐾
   </text>
 
-  
-  <text x="500" y="108" text-anchor="middle" fill="#E6EDF3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15" letter-spacing="1">
+  <text x="500" y="84" text-anchor="middle" fill="#E6EDF3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" letter-spacing="1">
     ⋆｡°✩ Full-Stack &amp; Systems Dev | Furry Femboy :3 ✩°｡⋆
   </text>
 </svg>
