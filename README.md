@@ -21,7 +21,7 @@ Most of my time goes into **JavaScript, TypeScript, Node.js, Discord.js, and Min
 - 🔭 **Currently cooking:** Custom Discord bots, Minecraft projects, and lightweight dev tools~
 - 🌱 **Currently leveling up:** Advanced Luau, 3D modeling & rigging, and low-level script optimization.
 - ⚡ **Vibe & Interests:** Self-hosting everything, backend architecture, game modding, system debloating, and squeezing max FPS out of setups `>.<`
-- 💬 **Ask me about:** Node.js, Discord.js, Fabric modding, Skript, Luau, or performance tuning `:ε`
+- 💬 **Ask me about:** Node.js, Discord.js, Fabric modding, Skript, Luau, or performance tuning `^w^`
 
 ---
 
