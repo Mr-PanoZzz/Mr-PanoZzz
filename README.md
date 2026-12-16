@@ -42,7 +42,7 @@ I love pulling software and hardware apart to see how they tick, stripping out b
 
 ### 🚀 Featured Project & Stats
 
-**🎮 GreekFear Roleplay Reborn** — A custom Minecraft Fabric roleplay server featuring bespoke mods, FiveM-inspired Skript mechanics, and seamless Discord integration~
+**🎮 GreekFear Roleplay Reborn** — A custom Minecraft Fabric roleplay server featuring bespoke mods, FiveM-inspired Skript mechanics, and seamless Discord integration~ <sub>([Join Here](https://discord.gg/XZeNfgcvTd))</sub>
 
 <p align="left">
   <img src="https://github-stats-extended.vercel.app/api?username=Mr-PanoZzz&show_icons=true&include_all_commits=true&bg_color=0D1117&title_color=00F5FF&icon_color=00F5FF&text_color=E6EDF3&border_color=00F5FF" alt="GitHub Statistics" height="150" />
