@@ -43,14 +43,8 @@ I enjoy understanding how things work behind the scenes, experimenting with diff
 
 ### 🚀 Featured Projects
 
-**🛡️ GreekFear Security**  
-A Discord bot project focused on server security, moderation, automation, and management, with different editions and feature sets.
-
 **🎮 GreekFear Roleplay Reborn**  
 A Minecraft roleplay project focused on creating a customized multiplayer experience with its own systems and features.
-
-**🔧 Minecraft Development**  
-Custom Minecraft mods, compatibility solutions, server utilities, and quality-of-life features.
 
 ---
 
