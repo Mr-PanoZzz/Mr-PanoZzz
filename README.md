@@ -19,9 +19,8 @@ I love pulling software and hardware apart just to see how they tick under the h
 Most of my time goes into **JavaScript, TypeScript, Node.js, Discord.js, and Minecraft modding**—whether that's crafting custom Fabric mechanics, scripting server-side systems, or optimizing backends until latency hits rock bottom ✨
 
 - 🔭 **Currently cooking:** Custom Discord bots, Minecraft projects, and lightweight dev tools~
-- 🌱 **Currently leveling up:** Advanced Luau, 3D modeling & rigging, and low-level script optimization.
+- 🌱 **Currently leveling up:** Advanced Luau, 3D modeling & rigging, and low-level script optimization. `^w^`
 - ⚡ **Vibe & Interests:** Self-hosting everything, backend architecture, game modding, system debloating, and squeezing max FPS out of setups `>.<`
-- 💬 **Ask me about:** Node.js, Discord.js, Fabric modding, Skript, Luau, or performance tuning `^w^`
 
 ---
 
