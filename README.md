@@ -57,8 +57,8 @@ Custom Minecraft mods, compatibility solutions, server utilities, and quality-of
 ### 📊 GitHub Statistics
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=real69xaros&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=real69xaros&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" height="165" />
+  <img src="https://github-stats-extended.vercel.app/api?username=Mr-PanoZzz&show_icons=true&include_all_commits=true&theme=midnight-purple" alt="GitHub Statistics" height="165" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=Mr-PanoZzz&layout=compact&theme=midnight-purple" alt="Most Used Languages" height="165" />
 </p>
 
 ---
