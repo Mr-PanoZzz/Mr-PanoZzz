@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0D1117&height=140&section=header&text=%E2%9C%A7%20Mr_PanoZzz%20%F0%9F%90%BA%F0%9F%90%BE&fontSize=40&fontColor=00F5FF&fontAlignY=42&desc=%E2%94%80%20Full-Stack%20%26%20Systems%20Dev%20%7C%20Furry%20Femboy%20%3A%CE%B5%20%E2%94%80&descSize=15&descColor=E6EDF3&descAlignY=68&stroke=00F5FF&strokeWidth=2" width="100%" />
+  <img src="./banner.svg" alt="Mr_PanoZzz Banner" width="100%" />
 </div>
 
 <div align="center">
