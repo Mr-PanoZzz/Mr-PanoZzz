@@ -8,10 +8,6 @@
   </a>
 </div>
 
-<p align="center">
-  <sub>✧･ﾟ: *✧･ﾟ:* &nbsp; 🐾 &nbsp; *:･ﾟ✧*:･ﾟ✧</sub>
-</p>
-
 ### 🐾 About Me ~
 
 Hewwo~ I'm **Panos** (`Mr_PanoZzz`) — a black-and-cyan wolf, full-stack dev, and certified systems tinkerer `:3`
@@ -24,10 +20,6 @@ Most of my time goes into **JavaScript, TypeScript, Node.js, Discord.js, and Min
 - 🌱 **Currently leveling up:** Advanced Luau, 3D modeling & rigging, and low-level script optimization.
 - ⚡ **Vibe & Interests:** Self-hosting everything, backend architecture, game modding, system debloating, and squeezing max FPS out of setups `>.<`
 - 💬 **Ask me about:** Node.js, Discord.js, Fabric modding, Skript, Luau, or performance tuning `^w^`
-
-<p align="center">
-  <sub>✧･ﾟ: *✧･ﾟ:* &nbsp; 🐺 &nbsp; *:･ﾟ✧*:･ﾟ✧</sub>
-</p>
 
 ### 🧰 Tech Stack & Tools
 
@@ -56,28 +48,16 @@ Most of my time goes into **JavaScript, TypeScript, Node.js, Discord.js, and Min
 ![Git](https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=00F5FF)
 ![VS Code](https://img.shields.io/badge/VS_Code-0D1117?style=for-the-badge&logo=visualstudiocode&logoColor=00F5FF)
 
-<p align="center">
-  <sub>✧･ﾟ: *✧･ﾟ:* &nbsp; ✨ &nbsp; *:･ﾟ✧*:･ﾟ✧</sub>
-</p>
-
 ### 🚀 Featured Project
 
 **🎮 GreekFear Roleplay Reborn**  
 A custom Minecraft Fabric roleplay server featuring bespoke mods, FiveM-inspired Skript mechanics, and seamless Discord integration~
-
-<p align="center">
-  <sub>✧･ﾟ: *✧･ﾟ:* &nbsp; 📊 &nbsp; *:･ﾟ✧*:･ﾟ✧</sub>
-</p>
 
 ### 📊 GitHub Stats
 
 <p align="left">
   <img src="https://github-stats-extended.vercel.app/api?username=Mr-PanoZzz&show_icons=true&include_all_commits=true&bg_color=0D1117&title_color=00F5FF&icon_color=00F5FF&text_color=E6EDF3&border_color=00F5FF" alt="GitHub Statistics" height="165" />
   <img src="https://github-stats-extended.vercel.app/api/top-langs?username=Mr-PanoZzz&layout=compact&bg_color=0D1117&title_color=00F5FF&text_color=E6EDF3&border_color=00F5FF" alt="Most Used Languages" height="165" />
-</p>
-
-<p align="center">
-  <sub>✧･ﾟ: *✧･ﾟ:* &nbsp; 💬 &nbsp; *:･ﾟ✧*:･ﾟ✧</sub>
 </p>
 
 ### 📫 Where to Find Me
